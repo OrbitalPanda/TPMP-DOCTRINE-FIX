@@ -2062,6 +2062,26 @@ ideas = {
 				###air_range_factor = 0.15
 			###}
 		###}
+
+		ABDA_corps_expeditionnaire_spirit = {
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			picture = generic_volunteer_expedition_bonus
+
+			targeted_modifier = {
+				tag = JAP
+				defense_bonus_against = 0.10
+			}
+		}
 	}
 
 	
@@ -2383,7 +2403,7 @@ ideas = {
 			}
 						
 			research_bonus = {
-				naval_equipment = 0.15
+				cat_naval_tech = 0.15
 			}
 			
 			traits = { mediterranean_naval_manufacturer }
@@ -2395,7 +2415,7 @@ ideas = {
 			}
 						
 			research_bonus = {
-				naval_equipment = 0.15
+				cat_naval_tech = 0.15
 			}
 			
 			traits = { convoy_escort_naval_manufacturer }
@@ -2407,7 +2427,7 @@ ideas = {
 			}
 						
 			research_bonus = {
-				naval_equipment = 0.15
+				cat_naval_tech = 0.15
 			}
 			
 			traits = { atlantic_fleet_naval_manufacturer }
@@ -2419,7 +2439,7 @@ ideas = {
 			}
 						
 			research_bonus = {
-				naval_equipment = 0.15
+				cat_naval_tech = 0.15
 			}
 			
 			traits = { raiding_fleet_naval_manufacturer }

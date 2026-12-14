@@ -509,6 +509,7 @@ TPMP_USA_congress_category = {
                 limit = {
                     NOT = {
                         OR = {
+                            has_mio_equipment_type = TPMP_cat_eq_all_equipment
                             has_mio_equipment_type = capital_ship
                             has_mio_equipment_type = screen_ship
                             has_mio_equipment_type = carrier
@@ -522,7 +523,7 @@ TPMP_USA_congress_category = {
                         }
                     }
                 }
-                add_mio_size = 1
+                add_mio_funds = 1000
             }
             add_offsite_building = {
                 type = arms_factory
@@ -582,6 +583,7 @@ TPMP_USA_congress_category = {
         complete_effect = {
             every_military_industrial_organization = {
                 limit = {
+                    NOT = { has_mio_equipment_type = TPMP_cat_eq_all_equipment }
                     OR = {
                         has_mio_equipment_type = capital_ship
                         has_mio_equipment_type = screen_ship
@@ -595,7 +597,7 @@ TPMP_USA_congress_category = {
                         has_mio_equipment_type = mio_cat_eq_all_battleship
                     }
                 }
-                add_mio_size = 1
+                add_mio_funds = 1000
             }
             add_offsite_building = {
                 type = dockyard
@@ -849,7 +851,7 @@ TPMP_USA_congress_category = {
                 name = TPMP_USA_congress_mission_5_reward_tt
                 ahead_reduction = 0.5
                 uses = 1
-                category = naval_equipment
+                category = cat_naval_tech
             }
             IF = {
                 limit = {
@@ -1148,11 +1150,11 @@ TPMP_USA_congress_category = {
             }
             has_tech = engines_3
             OR = {
-                has_tech = improved_ship_hull_light
-                has_tech = improved_ship_hull_cruiser
-                has_tech = improved_ship_hull_heavy
-                has_tech = improved_ship_hull_carrier
-                has_tech = improved_ship_hull_submarine
+                has_tech = shiphulllight3_tech
+                has_tech = shiphullcruiser3_tech
+                has_tech = shiphullheavy3_tech
+                has_tech = shiphullcarrier3_tech
+                has_tech = shiphullsubmarine3_tech
             }
         }
         is_good = no
@@ -1218,164 +1220,164 @@ TPMP_USA_congress_category = {
             }
             IF = {
                 limit = {
-                    has_tech = improved_ship_hull_heavy
+                    has_tech = shiphullheavy3_tech
                 }
                 create_ship = {
-                    type = ship_hull_heavy_3
+                    type = ship_hull_heavy_1939
                     equipment_variant = "Heavy Ship"
                     creator = USA
                 }
                 create_ship = {
-                    type = ship_hull_heavy_3
+                    type = ship_hull_heavy_1939
                     equipment_variant = "Heavy Ship"
                     creator = USA
                 }
                 create_ship = {
-                    type = ship_hull_heavy_3
+                    type = ship_hull_heavy_1939
                     equipment_variant = "Heavy Ship"
                     creator = USA
                 }
             }
             ELSE_IF = {
                 limit = {
-                    has_tech = basic_ship_hull_heavy
+                    has_tech = shiphullheavy2_tech
                 }
                 create_ship = {
-                    type = ship_hull_heavy_2
+                    type = ship_hull_heavy_1936
                     equipment_variant = "Heavy Ship"
                     creator = USA
                 }
                 create_ship = {
-                    type = ship_hull_heavy_2
+                    type = ship_hull_heavy_1936
                     equipment_variant = "Heavy Ship"
                     creator = USA
                 }
                 create_ship = {
-                    type = ship_hull_heavy_2
+                    type = ship_hull_heavy_1936
                     equipment_variant = "Heavy Ship"
                     creator = USA
                 }
             }
             ELSE = {
                 create_ship = {
-                    type = ship_hull_heavy_1
+                    type = ship_hull_heavy_1936
                     equipment_variant = "Heavy Ship"
                     creator = USA
                 }
                 create_ship = {
-                    type = ship_hull_heavy_1
+                    type = ship_hull_heavy_1936
                     equipment_variant = "Heavy Ship"
                     creator = USA
                 }
                 create_ship = {
-                    type = ship_hull_heavy_1
+                    type = ship_hull_heavy_1936
                     equipment_variant = "Heavy Ship"
                     creator = USA
                 }
             }
             IF = {
                 limit = {
-                    has_tech = improved_ship_hull_cruiser
+                    has_tech = shiphullcruiser3_tech
                 }
                 create_ship = {
-                    type = ship_hull_cruiser_3
+                    type = ship_hull_cruiser_1939
                     equipment_variant = "Cruiser"
                     creator = USA
                 }
                 create_ship = {
-                    type = ship_hull_cruiser_3
+                    type = ship_hull_cruiser_1939
                     equipment_variant = "Cruiser"
                     creator = USA
                 }
                 create_ship = {
-                    type = ship_hull_cruiser_3
+                    type = ship_hull_cruiser_1939
                     equipment_variant = "Cruiser"
                     creator = USA
                 }
                 create_ship = {
-                    type = ship_hull_cruiser_3
+                    type = ship_hull_cruiser_1939
                     equipment_variant = "Cruiser"
                     creator = USA
                 }
                 create_ship = {
-                    type = ship_hull_cruiser_3
+                    type = ship_hull_cruiser_1939
                     equipment_variant = "Cruiser"
                     creator = USA
                 }
                 create_ship = {
-                    type = ship_hull_cruiser_3
+                    type = ship_hull_cruiser_1939
                     equipment_variant = "Cruiser"
                     creator = USA
                 }
                 create_ship = {
-                    type = ship_hull_cruiser_3
+                    type = ship_hull_cruiser_1939
                     equipment_variant = "Cruiser"
                     creator = USA
                 }
                 create_ship = {
-                    type = ship_hull_cruiser_3
+                    type = ship_hull_cruiser_1939
                     equipment_variant = "Cruiser"
                     creator = USA
                 }
                 create_ship = {
-                    type = ship_hull_cruiser_3
+                    type = ship_hull_cruiser_1939
                     equipment_variant = "Cruiser"
                     creator = USA
                 }
                 create_ship = {
-                    type = ship_hull_cruiser_3
+                    type = ship_hull_cruiser_1939
                     equipment_variant = "Cruiser"
                     creator = USA
                 }
             }
             ELSE = {
                 create_ship = {
-                    type = ship_hull_cruiser_2
+                    type = ship_hull_cruiser_1936
                     equipment_variant = "Cruiser"
                     creator = USA
                 }
                 create_ship = {
-                    type = ship_hull_cruiser_2
+                    type = ship_hull_cruiser_1936
                     equipment_variant = "Cruiser"
                     creator = USA
                 }
                 create_ship = {
-                    type = ship_hull_cruiser_2
+                    type = ship_hull_cruiser_1936
                     equipment_variant = "Cruiser"
                     creator = USA
                 }
                 create_ship = {
-                    type = ship_hull_cruiser_2
+                    type = ship_hull_cruiser_1936
                     equipment_variant = "Cruiser"
                     creator = USA
                 }
                 create_ship = {
-                    type = ship_hull_cruiser_2
+                    type = ship_hull_cruiser_1936
                     equipment_variant = "Cruiser"
                     creator = USA
                 }
                 create_ship = {
-                    type = ship_hull_cruiser_2
+                    type = ship_hull_cruiser_1936
                     equipment_variant = "Cruiser"
                     creator = USA
                 }
                 create_ship = {
-                    type = ship_hull_cruiser_2
+                    type = ship_hull_cruiser_1936
                     equipment_variant = "Cruiser"
                     creator = USA
                 }
                 create_ship = {
-                    type = ship_hull_cruiser_2
+                    type = ship_hull_cruiser_1936
                     equipment_variant = "Cruiser"
                     creator = USA
                 }
                 create_ship = {
-                    type = ship_hull_cruiser_2
+                    type = ship_hull_cruiser_1936
                     equipment_variant = "Cruiser"
                     creator = USA
                 }
                 create_ship = {
-                    type = ship_hull_cruiser_2
+                    type = ship_hull_cruiser_1936
                     equipment_variant = "Cruiser"
                     creator = USA
                 }
@@ -2333,6 +2335,11 @@ TPMP_USA_foreign_aid_category = {
         priority = 1
         is_good = yes
         days_mission_timeout = 30
+        cancel_trigger = {
+            NOT = {
+                country_exists = FRA
+            }
+        }
         timeout_effect = {
             activate_mission = TPMP_USA_FRA_lend_lease_mission
             set_temp_variable = { lend_lease_routes_var = 0 }
@@ -2582,6 +2589,9 @@ TPMP_USA_sanctions_category = {
         visible = {
             has_completed_focus = TPMP_USA_limited_intervention
         }
+        available = {
+            NOT = { has_war_with = GER }
+        }
         complete_effect = {
             GER = {
                 add_timed_idea = {
@@ -2598,6 +2608,9 @@ TPMP_USA_sanctions_category = {
         visible = {
             has_completed_focus = TPMP_USA_limited_intervention
         }
+        available = {
+            NOT = { has_war_with = ITA }
+        }
         complete_effect = {
             ITA = {
                 add_timed_idea = {
@@ -2613,6 +2626,9 @@ TPMP_USA_sanctions_category = {
         fire_only_once = yes
         visible = {
             has_completed_focus = TPMP_USA_limited_intervention
+        }
+        available = {
+            NOT = { has_war_with = JAP }
         }
         complete_effect = {
             JAP = {

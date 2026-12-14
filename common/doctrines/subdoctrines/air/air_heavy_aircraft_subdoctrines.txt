@@ -20,7 +20,6 @@ air_subdoctrine_night_bombing = {
             	original_tag = ENG  
             	original_tag = AST 
             	original_tag = CAN 
-            	original_tag = NZL 
             	original_tag = SAF 
         	}
     	}
@@ -222,6 +221,9 @@ air_subdoctrine_coastal_air_patrol = {
     xp_cost = 0
     xp_type = air
 
+    visible = {
+    	has_dlc = "By Blood Alone"
+    }
 
     available = {
         always = yes
@@ -267,6 +269,9 @@ air_subdoctrine_open_ocean_air_patrol = {
     xp_cost = 0
     xp_type = air
 
+    visible = {
+    	has_dlc = "By Blood Alone"
+    }
 
     available = {
         always = yes
@@ -311,6 +316,9 @@ air_subdoctrine_heavy_aircraft_focus = {
     xp_cost = 0
     xp_type = air
 
+    visible = {
+    	has_dlc = "By Blood Alone"
+    }
 
     available = {
         always = yes
