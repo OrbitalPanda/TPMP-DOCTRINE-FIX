@@ -363,7 +363,7 @@ NDefines.NNavy.LOW_ORG_FACTOR_ON_JOIN_COMBAT_DURATION = 4.0	-- low org of the sh
 
 NDefines.NNavy.BASE_POSITIONING = 0.8				-- base value for positioning
 NDefines.NNavy.COMBAT_INITIAL_DURATION = 24
-NDefines.NNavy.RELATIVE_SURFACE_DETECTION_TO_POSITIONING_FACTOR = 1
+NDefines.NNavy.RELATIVE_SURFACE_DETECTION_TO_POSITIONING_FACTOR = 0.1
 NDefines.NNavy.HIGHER_CARRIER_RATIO_POSITIONING_PENALTY_FACTOR = 0.5
 NDefines.NNavy.MAX_CARRIER_RATIO_POSITIONING_PENALTY_FACTOR = 0.25
 NDefines.NNavy.POSITIONING_PENALTY_FOR_SHIPS_JOINED_COMBAT_AFTER_IT_STARTS = 0
@@ -442,7 +442,7 @@ NDefines.NNavy.DOMINANCE_PER_SHIP_PER_CARRIER_SIZE = 0.1	-- bonus to dominance b
 NDefines.NNavy.DOMINANCE_PER_SHIP_PER_HEAVY_GUN_ATTACK = 0.01	-- bonus to dominance based on the heavy attack, min value is 0
 
 NDefines.NNavy.DOMINANCE_DAILY_GAIN_FACTOR = 0.05		-- Daily dominance gain, as a fraction of target value 
-NDefines.NNavy.DOMINANCE_DAILY_LOSS_FACTOR = 0.005		-- Daily dominance loss, as a fraction of previous target value 
+NDefines.NNavy.DOMINANCE_DAILY_LOSS_FACTOR = 0.01		-- Daily dominance loss, as a fraction of previous target value 
 NDefines.NNavy.DOMINANCE_CONTROLLED_THRESHOLD_RATIO = 0.5		-- Percentage of needed dominance control over enemies for you and friendlies to control a strategic sea region
 NDefines.NNavy.NAVAL_DOMINANCE_STRIKE_FORCE_FRACTION = 0.001		-- How much dominance points goes into one percent of the multiplier from strike force missions
 NDefines.NNavy.NAVAL_DOMINANCE_STRIKE_FORCE_MULTIREGION_DECAY = 0.03	-- Percentage that the strike force mission's naval dominance multiplier decreases with for each additional assigned region
